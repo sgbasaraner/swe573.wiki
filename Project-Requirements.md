@@ -1,6 +1,6 @@
 ### Authentication and Authorization
 
-1.1 User created a profile by providing their email address, username and password
+1.1 User creates a profile by providing their email address, username and password
 
 1.2 User logs in to use their account
 
