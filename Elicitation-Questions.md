@@ -1,0 +1,3 @@
+1. Should there be a search functionality? How advanced should it be?
+1. Should there be a messaging functionality? How should it work?
+1. Should there be common timelines for all users (for example: home page (general timeline including everyone), category-specific timelines) or should all users get specific timelines for themselves? If they'll get user-specific timelines, what algorithm should we use to determine what they should see?
