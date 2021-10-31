@@ -15,3 +15,12 @@ After Eda sees her message and approves the application, they exchange phone num
 
 The weekend comes and Eda teaches Ece a great Adana kebab recipe. She then goes to her profile page on the website, where her profile details and past interactions are listed, she clicks the "Rate" button next to Eda's listing to give her a 5 star rating.
 
+---
+
+Rick, a 32 year old IT professional uses the website pretty frequently. He is known in the gaming community of the website because he always offers help with some games and posts listings to play games with people often. 
+
+One day, while scrolling through gaming feed, he sees an event called "Mario Kart Party" along with who posted it and date, time, location details. He sees that the event is hosted by Ece in Ece's house tomorrow night. He clicks on the event's name to get redirected into the events page. He gets very excited about the prospect of playing Mario Kart and messages Ece from the page, asking for location details.
+
+Meanwhile, a disappointed Ece (because Mario games are unpopular) becomes very happy when she sees that she has a new message. She sends her location information to Rick to meet with him and play Mario Kart.
+
+Tomorrow night comes and the event becomes a big success, they both have a lot of fun and give 5 stars to each other.
