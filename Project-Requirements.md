@@ -80,3 +80,9 @@
 7.9 Meetup holder user has to approve the meetup guests.
 
 7.10 After a meetup ends, the guests and the hosts can rate each other.
+
+### Messaging
+
+8.1 User can send private messages to other users.
+
+8.2 User can display all private messages sent from other users to them.
