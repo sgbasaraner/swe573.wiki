@@ -24,6 +24,10 @@
 
 2.6 User gets reminder emails when the service date is approaching
 
+2.7 Service offerer user has to approve the service users.
+
+2.8 After the service offerer approved the service users, both parties can rate each other.
+
 ### Using Services
 
 3.1 User can sign up for a service offered by another user if they have enough time credits.
@@ -72,3 +76,7 @@
 7.7 User can unjoin any meetups they previously joined
 
 7.8 User gets reminder emails when the meetup date is approaching
+
+7.9 Meetup holder user has to approve the meetup guests.
+
+7.10 After a meetup ends, the guests and the hosts can rate each other.
