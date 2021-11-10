@@ -34,13 +34,11 @@
 
 3.3 When a user wants to use a service, the offerer gets a notification.
 
-### Timeline
+### Feed
 
 4.1 When a user offers a service, it shows up in the timeline of other users who are interested in that interest
 
-4.2 When a user takes a service offer, it shows up in the timeline of other users who are interested in that interest
-
-4.3 User can see any events they are suitable for in their timeline
+4.2 User can see any meetups they are suitable for in their timeline
 
 
 ### Onboarding Flow
