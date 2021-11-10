@@ -12,7 +12,7 @@
 
 ### Offering Services
 
-2.1 User can offer a service by filling a form in which they pick the category of service, the time they offer, the details of the service and time constraints (if any)
+2.1 User can offer a service by filling a form in which they pick the category of service, the time they offer, the location of the service, the details of the service and time constraints (if any)
 
 2.2 The system makes their offering immediately visible to the other users after the user completes the form successfully
 
@@ -22,11 +22,9 @@
 
 2.5 User can cancel their service offering
 
-2.6 User gets reminder emails when the service date is approaching
+2.6 Service offerer user has to approve the service users.
 
-2.7 Service offerer user has to approve the service users.
-
-2.8 After the service offerer approved the service users, both parties can rate each other.
+2.7 After the service offerer approved the service users, both parties can rate each other.
 
 ### Using Services
 
@@ -34,7 +32,7 @@
 
 3.2 User can cancel their request to use a service.
 
-3.3 User gets reminder emails when the service date is approaching
+3.3 When a user wants to use a service, the offerer gets a notification.
 
 ### Timeline
 
@@ -53,11 +51,9 @@
 
 5.3 User is informed how the website works when they sign up
 
-### Searching
+### Filtering
 
-6.1 User can search for their interests
-
-6.2 User can browse the services filtered by interests
+6.1 User can browse the services/meetups filtered by interests
 
 ### Meetups
 
@@ -75,7 +71,7 @@
 
 7.7 User can unjoin any meetups they previously joined
 
-7.8 User gets reminder emails when the meetup date is approaching
+7.8 Meetup holder gets notifications when a user joins the meetup.
 
 7.9 Meetup holder user has to approve the meetup guests.
 
@@ -86,3 +82,13 @@
 8.1 User can send private messages to other users.
 
 8.2 User can display all private messages sent from other users to them.
+
+### Following
+
+9.1 A user can follow any other user.
+
+9.2 When a user follows another user, the followed user gets a notification.
+
+9.3 Users have a separate feed where they only see services/meetups offered by those they follow.
+
+9.4 Any user can see any user's followers in their profile page.
