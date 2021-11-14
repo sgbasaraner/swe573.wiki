@@ -12,7 +12,7 @@
 
 ### Offering Services
 
-2.1 User can offer a service by filling a form in which they pick the category of service, the title of the service, the time they offer, the location of the service, the details of the service and time constraints (if any)
+2.1 User can offer a service by filling a form in which they pick the category of service, the title of the service, the time they offer, the location of the service, the details of the service, and the duration of the service.
 
 2.2 The system makes their offering immediately visible to the other users after the user completes the form successfully
 
@@ -57,7 +57,7 @@
 
 7.1 User can discover other users with same interests
 
-7.2 User can organize meetups within a community of certain interest by filling a form in which they pick the category of meetup, the title of the meetup, the time the meetup is going to be held, the location of the meetup and the details of the meetup.
+7.2 User can organize meetups within a community of certain interest by filling a form in which they pick the category of meetup, the title of the meetup, the time the meetup is going to be held, the location of the meetup, the duration of the meetup and the details of the meetup.
 
 7.3 User can browse meetups organized by others
 
