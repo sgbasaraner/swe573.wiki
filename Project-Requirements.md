@@ -73,7 +73,7 @@
 
 7.9 Meetup holder user has to approve the meetup guests.
 
-7.10 After a meetup ends, the guests and the hosts can rate each other.
+7.10 After a meetup ends, the guests can rate the meetup.
 
 ### Messaging
 
@@ -95,4 +95,4 @@
 
 10.1 After each service/meetup ends, users can rate that service/meetup out of 5.
 
-10.2 A user's meetup and service ratings are displayed in the profile page.
+10.2 A user's meetup and service ratings are displayed in their profile page.
