@@ -55,7 +55,7 @@
 
 7.1 User can discover other users with same interests
 
-7.2 User can organize meetups within a community of certain interest by filling a form in which they pick the category of meetup, the title of the meetup, the time the meetup is going to be held, the location of the meetup, the duration of the meetup and the details of the meetup.
+7.2 User can organize meetups within a community of certain interest by filling a form in which they pick the category of meetup, the title of the meetup, the time the meetup is going to be held, the capacity of the meetup, the location of the meetup, the duration of the meetup and the details of the meetup.
 
 7.3 User can browse meetups organized by others
 
