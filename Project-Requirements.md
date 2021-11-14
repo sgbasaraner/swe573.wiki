@@ -89,8 +89,6 @@
 
 ### Rating
 
-10.1 After each service/meetup ends, users can rate that service/meetup out of 5.
+10.1 After each service/meetup ends, users can rate other participants out of 5.
 
 10.2 A user's meetup and service ratings (average of both joined/hosted meetups/services) are displayed in their profile page.
-
-10.2 After each service/meetup ends, the host can rate participants out of 5.
