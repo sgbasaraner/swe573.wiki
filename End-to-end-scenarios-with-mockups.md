@@ -1,4 +1,4 @@
-[Ece](https://github.com/sgbasaraner/swe573/wiki/User-Scenarios) is a 26 years old painting teacher who lives in Ankara. Since she likes working with children a lot, she wants to spend her time to working at a school and giving private lessons to children. At the same time, she would like to learn cooking to surprise her mother.
+Ece is a 26 years old painting teacher who lives in Ankara. Since she likes working with children a lot, she wants to spend her time to working at a school and giving private lessons to children. At the same time, she would like to learn cooking to surprise her mother.
 
 One of her best friends suggests she use the website to learn cooking in exchange for her painting lessons.
 
