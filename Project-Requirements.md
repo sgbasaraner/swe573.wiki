@@ -90,3 +90,9 @@
 9.3 Users have a separate feed where they only see services/meetups offered by those they follow.
 
 9.4 Any user can see any user's followers in their profile page.
+
+### Rating
+
+10.1 After each service/meetup ends, users can rate that service/meetup out of 5.
+
+10.2 A user's meetup and service ratings are displayed in the profile page.
