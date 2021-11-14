@@ -71,6 +71,8 @@
 
 7.9 Meetup holder user has to approve the meetup guests.
 
+7.10 User can unjoin any meetups
+
 ### Messaging
 
 8.1 User can send private messages to other users.
