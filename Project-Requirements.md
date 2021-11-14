@@ -12,7 +12,7 @@
 
 ### Offering Services
 
-2.1 User can offer a service by filling a form in which they pick the category of service, the title of the service, the time they offer, the location of the service, the details of the service, and the duration of the service.
+2.1 User can offer a service by filling a form in which they pick the category of service, the title of the service, the time they offer, the location of the service, the details of the service, the number of users allowed to use the service, and the duration of the service.
 
 2.2 The system makes their offering immediately visible to the other users after the user completes the form successfully
 
@@ -23,8 +23,6 @@
 2.5 User can cancel their service offering
 
 2.6 Service offerer user has to approve the service users.
-
-2.7 After the service offerer approved the service users, both parties can rate each other.
 
 ### Using Services
 
@@ -73,8 +71,6 @@
 
 7.9 Meetup holder user has to approve the meetup guests.
 
-7.10 After a meetup ends, the guests can rate the meetup.
-
 ### Messaging
 
 8.1 User can send private messages to other users.
@@ -95,4 +91,6 @@
 
 10.1 After each service/meetup ends, users can rate that service/meetup out of 5.
 
-10.2 A user's meetup and service ratings are displayed in their profile page.
+10.2 A user's meetup and service ratings (average of both joined/hosted meetups/services) are displayed in their profile page.
+
+10.2 After each service/meetup ends, the host can rate participants out of 5.
