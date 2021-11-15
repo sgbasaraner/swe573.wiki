@@ -67,7 +67,7 @@
 
 7.7 User can unjoin any meetups they previously joined
 
-7.8 Meetup holder gets notifications when a user joins the meetup.
+7.8 Meetup holder gets notifications when a user requests to joins the meetup.
 
 7.9 Meetup holder user has to approve the meetup guests.
 
